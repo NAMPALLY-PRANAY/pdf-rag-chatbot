@@ -9,7 +9,7 @@ backend/.venv/
 **/vectorstore/
 backend/uploads/*.pdf
 !backend/uploads/dummy.pdf
-
+Atomic habits ( PDFDrive ).pdf
 # Node modules and production builds
 frontend/node_modules/
 frontend/dist/
