@@ -1,0 +1,22 @@
+# Local PDF files for testing
+Atomic habits ( PDFDrive ).pdf
+
+# Python virtual environment
+backend/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+**/vectorstore/
+backend/uploads/*.pdf
+!backend/uploads/dummy.pdf
+
+# Node modules and production builds
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Logs and system files
+*.log
+.DS_Store
+.vscode/
